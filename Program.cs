@@ -21,7 +21,7 @@ builder.Services.AddCors(options =>
 {
     options.AddPolicy("corsPolicy", builder =>
     {
-        builder.WithOrigins("http://localhost:4200", "https://fwa.tahersamara.com")
+        builder.WithOrigins("http://localhost:4200", "https://fwa.tahersamara.com", "http://gz-gen-mon.wb.paltel.net")
         .AllowAnyMethod()
         .AllowAnyHeader()
         .AllowCredentials();

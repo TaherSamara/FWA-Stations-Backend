@@ -855,3 +855,4 @@ D:\FWA\FWA-Backend\obj\Release\net10.0\refint\FWA-Stations.dll
 D:\FWA\FWA-Backend\obj\Release\net10.0\FWA-Stations.pdb
 D:\FWA\FWA-Backend\obj\Release\net10.0\FWA-Stations.genruntimeconfig.cache
 D:\FWA\FWA-Backend\obj\Release\net10.0\ref\FWA-Stations.dll
+D:\FWA\FWA-Backend\bin\Release\net10.0\dotnet-tools.json
