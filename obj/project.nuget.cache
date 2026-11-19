@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "HSm8T0ULsgc=",
+  "dgSpecHash": "x+P/W85gPF0=",
   "success": true,
-  "projectFilePath": "D:\\Paltel\\FWA-System\\FWA-Backend\\FWA-Stations.csproj",
+  "projectFilePath": "D:\\FWA\\FWA-Backend\\FWA-Stations.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\CHIP2026\\.nuget\\packages\\azure.core\\1.47.1\\azure.core.1.47.1.nupkg.sha512",
     "C:\\Users\\CHIP2026\\.nuget\\packages\\azure.identity\\1.14.2\\azure.identity.1.14.2.nupkg.sha512",

@@ -76,6 +76,7 @@ app.UseAuthorization();
 app.UseExceptionHandler();
 
 app.MapControllers();
+app.MapGet("/health", () => Results.Ok("ok")).AllowAnonymous();
 
 if (app.Environment.IsDevelopment())
 {
