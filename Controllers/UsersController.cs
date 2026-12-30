@@ -4,6 +4,7 @@ using FWA_Stations.ViewModels.Users;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
+using System.Security.Cryptography;
 
 namespace FWA_Stations.Controllers;
 
@@ -73,13 +74,16 @@ public class UsersController(IServiceProvider serviceProvider) : BaseController(
         if (userExist)
             return Ok(new SuccessResponse(false, "User Already Exists"));
 
+        // Random initial password, returned once so the admin can hand it over
+        var password = RandomNumberGenerator.GetString("ABCDEFGHJKMNPQRSTUVWXYZabcdefghjkmnpqrstuvwxyz23456789", 12);
+
         var newUser = new Users
         {
             first_name = model.first_name?.Trim() ?? "",
             last_name = model.last_name?.Trim() ?? "",
             email = model.email?.ToLower().Trim() ?? "",
             image = await UploadImageAsync(model.image, "Users"),
-            password = Encrypt($"{model.first_name.ToLower()}@123"),
+            password = Encrypt(password),
             insert_user_id = GetMyID(),
             insert_date = DateTime.UtcNow
         };
@@ -100,7 +104,7 @@ public class UsersController(IServiceProvider serviceProvider) : BaseController(
             await db.SaveChangesAsync();
         }
 
-        return Ok(new SuccessResponse(true, "User Added Successfully"));
+        return Ok(new SuccessResponse(true, "User Added Successfully", new { password }));
     }
 
 

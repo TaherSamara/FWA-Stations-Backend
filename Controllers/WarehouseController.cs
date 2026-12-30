@@ -33,7 +33,7 @@ public class WarehouseController(IServiceProvider serviceProvider) : BaseControl
             query = query.Where(x => EF.Functions.Like(x.device_type, pattern)
                 || EF.Functions.Like(x.serial_number, pattern)
                 || EF.Functions.Like(x.customer_line_code, pattern)
-                || EF.Functions.Like(x.assigned_user.full_name, pattern));
+                || EF.Functions.Like(x.assigned_user.first_name + " " + x.assigned_user.last_name, pattern));
         }
 
         vm.data = query
