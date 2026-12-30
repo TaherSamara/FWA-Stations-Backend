@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("FWA-Stations")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+735dc27cad2943056e3b1ccdfccee2b9e414398a")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b85379ff51698efd96a17894e075bc2719f29608")]
 [assembly: System.Reflection.AssemblyProductAttribute("FWA-Stations")]
 [assembly: System.Reflection.AssemblyTitleAttribute("FWA-Stations")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
